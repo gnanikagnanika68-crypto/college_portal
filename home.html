@@ -1,0 +1,123 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Portal</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+
+    <div class="logo">
+        🎓 College Portal
+    </div>
+
+    <div class="nav-links">
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'student' %}">Students</a>
+        <a href="{% url 'faculty' %}">Faculty</a>
+        <a href="{% url 'courses' %}">Courses</a>
+        <a href="{% url 'about' %}">About</a>
+        <a href="{% url 'contact' %}">Contact</a>
+    </div>
+
+</nav>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>Welcome to Our College</h1>
+
+        <p>
+            Learn • Grow • Succeed
+        </p>
+
+        <a href="{% url 'about' %}" class="btn">
+            view college
+        </a>
+    </div>
+
+    <img src="{% static 'images/college.png' %}" alt="College Campus"
+    class="college-image">
+
+</section>
+
+<section class="cards">
+
+    <div class="card">
+
+        <img src="{% static 'images/study.png' %}" alt="Students">
+
+        <h2>Students</h2>
+
+        <p>
+            Learn, explore and build your future.
+        </p>
+
+        <a href="{% url 'student' %}" class="btn">
+            View Students
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <img src="{% static 'images/faculty.png' %}" alt="Faculty">
+
+        <h2>Faculty</h2>
+
+        <p>
+            Experienced faculty to guide students.
+        </p>
+
+        <a href="{% url 'faculty' %}" class="btn">
+            View Faculty
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <img src="{% static 'images/courses.webp' %}" alt="Courses">
+
+        <h2>Courses</h2>
+
+        <p>
+            Quality courses for successful careers.
+        </p>
+
+        <a href="{% url 'courses' %}" class="btn">
+            View Courses
+        </a>
+
+    </div>
+
+</section>
+
+<section class="about">
+
+    <h2>About Our College</h2>
+
+    <p>
+        Quality education, practical learning and
+        student development.
+    </p>
+
+    <a href="{% url 'about' %}" class="btn">
+        Learn More
+    </a>
+
+</section>
+
+<footer>
+
+    <p>© 2026 College Portal | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
